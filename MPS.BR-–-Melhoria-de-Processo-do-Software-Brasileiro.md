@@ -1,4 +1,5 @@
 **# 1. INTRODUÇÃO**
+
 O avanço da tecnologia e a crescente competitividade no mercado de software exigem que as organizações adotem práticas que garantam qualidade, eficiência e padronização de seus processos. Nesse contexto, surgem modelos de melhoria de processos, como o MPS.BR (Melhoria de Processo do Software Brasileiro), criado com o objetivo de adaptar boas práticas internacionais à realidade das empresas brasileiras.
 
 O MPS.BR foi desenvolvido para aumentar a competitividade das organizações de tecnologia da informação (TI), principalmente micro, pequenas e médias empresas, promovendo a melhoria contínua dos processos de software e serviços.
