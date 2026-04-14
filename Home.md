@@ -82,3 +82,15 @@ Além disso, empresas certificadas ganham maior credibilidade e oportunidades de
 O MPS.BR é um modelo essencial para a melhoria dos processos de software no Brasil, especialmente para pequenas e médias empresas. Ele permite que organizações evoluam de forma estruturada, aumentando sua eficiência e competitividade.
 
 Mesmo sendo inspirado no CMMI, o MPS.BR se destaca por ser mais acessível e adaptado à realidade brasileira, tornando-se uma excelente alternativa para empresas que desejam melhorar seus processos sem altos custos.
+
+### 9. REFERÊNCIAS (ABNT)
+
+SOFTEX. MPS.BR – Melhoria do Processo de Software Brasileiro. Disponível em: https://softex.br/mpsbr/. Acesso em: 13 abr. 2026.
+
+BLOG DA QUALIDADE. O que é o MPS-BR. Disponível em: https://blogdaqualidade.com.br. Acesso em: 13 abr. 2026.
+
+DEVMEDIA. Melhoria do Processo de Software Brasileiro. Disponível em: https://www.devmedia.com.br. Acesso em: 13 abr. 2026.
+
+ESTRATÉGIA CONCURSOS. Governança de TI – MPS.BR. Disponível em: https://www.estrategiaconcursos.com.br. Acesso em: 13 abr. 2026.
+
+TECHNOSOFTWARE. Importância do MPS.BR. Disponível em: https://technosoftware.com.br. Acesso em: 13 abr. 2026.
